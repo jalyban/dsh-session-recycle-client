@@ -1,0 +1,38 @@
+{
+  "menu": {
+    "moveToTrash": "移到回收站：{title}"
+  },
+  "panel": {
+    "sectionTitle": "回收站",
+    "loading": "加载中…",
+    "refresh": "刷新",
+    "purgeAll": "清空回收站",
+    "emptyTitle": "回收站是空的",
+    "emptyDesc": "删除的会话会出现在这里，可随时恢复或彻底删除。",
+    "deletedAt": "删除时间：{time}",
+    "size": "大小：{size}",
+    "turns": "轮数：{n}",
+    "cwd": "目录：{cwd}"
+  },
+  "action": {
+    "restore": "恢复",
+    "purge": "彻底删除"
+  },
+  "toast": {
+    "movedToTrash": "已移到回收站：{title}",
+    "restored": "已恢复",
+    "restoreFailed": "恢复失败：{err}",
+    "purged": "已彻底删除",
+    "purgeFailed": "彻底删除失败：{err}",
+    "purgedAll": "回收站已清空",
+    "purgeAllFailed": "清空失败：{err}",
+    "loadFailed": "加载失败：{err}"
+  },
+  "confirm": {
+    "purge": "确定要彻底删除吗？此操作不可恢复。",
+    "purgeAll": "确定要清空整个回收站吗？所有内容将永久删除。"
+  },
+  "shortcut": {
+    "moveToTrash": "移到回收站"
+  }
+}
