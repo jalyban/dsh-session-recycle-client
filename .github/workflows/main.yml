@@ -1,0 +1,29 @@
+# .github/workflows/build.yml
+name: Build client.js
+on:
+  workflow_dispatch:  # 手动触发
+  push:
+    paths: [ 'client/**' ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'pnpm'
+          cache-dependency-path: client/pnpm-lock.yaml
+      - name: Install & Build
+        working-directory: ./client
+        run: |
+          pnpm install
+          pnpm build
+      - name: Upload client.js
+        uses: actions/upload-artifact@v4
+        with:
+          name: client.js
+          path: ../lib/client.js
+          retention-days: 7
